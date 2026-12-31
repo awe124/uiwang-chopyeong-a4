@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>의왕초평 A-4블록 통합공공임대주택</title>
+  <meta name="description" content="꿈꾸던 미래, 행복한 내일. 의왕초평 A-4블록 통합공공임대주택 입지·교통·단지 안내." />
+  <meta name="theme-color" content="#0b6b9d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="의왕초평 A-4블록 통합공공임대주택" />
+  <meta property="og:description" content="꿈꾸던 미래, 행복한 내일. 의왕초평 A-4블록 통합공공임대주택 입지와 단지 안내." />
+  <meta property="og:image" content="assets/landing.webp" />
+  <meta property="og:image:alt" content="의왕초평 A-4블록 통합공공임대주택 안내" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#top">본문 바로가기</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="의왕초평 A-4블록 상단으로 이동">
+        <span class="brand-title">의왕초평 <strong>A-4블록</strong></span>
+        <span class="brand-subtitle">통합공공임대주택</span>
+      </a>
+      <nav class="quick-nav" aria-label="주요 링크">
+        <a href="https://www.lh.or.kr" target="_blank" rel="noopener noreferrer">LH 홈페이지<span class="sr-only"> (새 창)</span></a>
+        <a href="https://apply.lh.or.kr" target="_blank" rel="noopener noreferrer">LH 청약플러스<span class="sr-only"> (새 창)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="page" tabindex="-1">
+    <h1 class="sr-only">의왕초평 A-4블록 통합공공임대주택 안내</h1>
+    <img class="landing-image" src="assets/landing.webp" width="843" height="2048" fetchpriority="high"
+      alt="꿈꾸던 미래, 행복한 내일. 의왕초평 A-4블록 통합공공임대주택 안내. 의왕역 생활권과 주변 자연환경, 교통망도, 토지이용계획도, 단지 조감도와 배치도." />
+    <section class="sr-only" aria-label="이미지 주요 내용">
+      <p>1호선 의왕역 생활권으로, 영동고속도로와 과천봉담도시고속화도로를 이용할 수 있습니다.</p>
+      <p>왕송호수와 부곡근린공원 등 주변 자연환경, 교통망도와 토지이용계획도, 단지 조감도와 배치도를 안내합니다.</p>
+      <p>공급기관은 한국토지주택공사 경기남부지역본부이며, LH 콜센터는 1600-1004입니다.</p>
+    </section>
+  </main>
+
+  <div class="floating-cta" aria-label="고정 바로가기">
+    <a class="cta-apply" href="https://apply.lh.or.kr" target="_blank" rel="noopener noreferrer">청약플러스 바로가기<span class="sr-only"> (새 창)</span></a>
+  </div>
+  <button class="to-top" type="button" aria-label="상단으로 이동" hidden>맨 위</button>
+  <script>
+    (() => {
+      const topButton = document.querySelector('.to-top');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const updateTopButton = () => { topButton.hidden = window.scrollY <= 500; };
+      window.addEventListener('scroll', updateTopButton, { passive: true });
+      window.addEventListener('pageshow', updateTopButton);
+      updateTopButton();
+      topButton.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+      });
+    })();
+  </script>
+</body>
+</html>
